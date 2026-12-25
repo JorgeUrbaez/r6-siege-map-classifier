@@ -1,0 +1,7 @@
+3966 examples, 16 maps, 35 operators
+random guessing: 1 / 16 = 6.2%
+linear kernel:       46.9%
+RBF kernel:          82.6%
+logistic regression: 78.3%
+gamma chosen in each fold: [30, 60, 100, 30, 60, 100, 100, 60, 30, 60]
+C chosen in each fold: [1000, 1000, 1000, 10000, 10000, 10000, 10000, 10000, 1000, 1000]
